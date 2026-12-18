@@ -32,7 +32,7 @@ The application does not include advertising or usage analytics.
 
 Files are not automatically uploaded to Nodra's developers. Optional cloud functionality communicates with the corresponding service when authorized by the user.
 
-*Se ha eliminado un vínculo potencialmente inseguro*
+*[Read our Privacy Policy](https://boca01.github.io/Nodra-Pages/privacy-policy.html)*
 
 ## Support
 
